@@ -3,172 +3,175 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SheiCa's Shop | Vitaminas y Suplementos</title>
+    <title>SheiCa's Shop | Suplementos Deportivos de Confianza</title>
     <link rel="stylesheet" href="styles.css">
-    <!-- Font Awesome para iconos -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Fuente de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <!-- Header / Hero Section (Imagen 1 extendida como fondo) -->
-    <header class="hero" id="inicio">
-        <div class="hero-content">
-            <!-- Logotipo Marca (Imagen 27) -->
-            <div class="logo-container">
-                <img src="imagen27-logo.jpg" alt="SheiCa's Shop Logo" class="main-logo">
-            </div>
-            <div class="hero-text">
-                <h1>La calidad nunca pasa de moda</h1>
-                <h2>Y en SheiCa's Shop la tienes asegurada</h2>
-                <p>No solo compres, APRENDE. No sigas moda, COMPRENDE.</p>
-                <a href="#catalogo" class="btn-primary">Ver Catálogo</a>
-            </div>
+    <!-- Header / Navegación -->
+    <header class="header">
+        <div class="logo-container">
+            <!-- El Logo SC -->
+            <h1 class="logo"><span class="purple">S</span><span class="orange">C</span></h1>
+            <div class="brand-name">SheiCa's Shop</div>
         </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#educacion">Aprende</a></li>
+                <li><a href="#testimonios">Reseñas</a></li>
+                <li><a href="#contacto" class="btn-primary">Contáctame</a></li>
+            </ul>
+            <div class="menu-mobile" id="mobile-menu-btn">☰</div>
+        </nav>
     </header>
 
-    <!-- Sección de Categorías (Imágenes 23 y 24) -->
-    <section class="categories-section" id="catalogo">
+    <!-- Sección Hero -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>La calidad nunca pasa de moda y en <span class="highlight">SheiCa's Shop</span> la tienes asegurada.</h2>
+            <p>Suplementos deportivos, vitaminas y asesoría real para llevar tu rendimiento al siguiente nivel.</p>
+            <a href="https://wa.me/5352433031" target="_blank" class="btn-hero">Pedir Ahora por WhatsApp</a>
+        </div>
+        <div class="hero-image">
+            <!-- AQUÍ COLOCAR LA IMAGEN DE LA BOLSA O LOGO -->
+            <img src="assets/tote-bag.jpg" alt="SheiCa's Shop Tote Bag">
+        </div>
+    </section>
+
+    <!-- Sección Nosotros (Historia) -->
+    <section id="nosotros" class="section-gray">
         <div class="container">
-            <h2 class="section-title">Nuestras Categorías</h2>
-            <div class="categories-grid">
-                <!-- Imagen 23: Fat Burners -->
-                <div class="category-card">
-                    <img src="imagen23-categoria-fatburner.jpg" alt="Fat Burners">
-                    <div class="category-info">
-                        <h3>🔥 Fat Burners</h3>
-                        <p>Acelera tu metabolismo incluso en reposo. Pierde peso con energía.</p>
-                        <a href="#fatburner-products" class="btn-category">Ver Productos</a>
-                    </div>
+            <h3>Conoce Nuestra Historia</h3>
+            <div class="about-content">
+                <div class="about-text">
+                    <p><strong>¡Hola! Somos Sheila y Carlos, juntos somos SheiCa's Shop.</strong></p>
+                    <p>Empezamos vendiendo pezoneras de silicona y haciendo encargos personalizados de Shein, adaptándonos siempre a los gustos de nuestros clientes. Hoy, nuestro nicho son los <strong>suplementos deportivos</strong>, convirtiéndonos en tu tienda de confianza para potenciar tus resultados.</p>
+                    <p class="slogan">"No solo compres, APRENDE. No sigas moda, COMPRENDE."</p>
                 </div>
-                <!-- Imagen 24: Pre-entrenos -->
-                <div class="category-card">
-                    <img src="imagen24-categoria-preentreno.jpg" alt="Pre-entrenos">
-                    <div class="category-info">
-                        <h3>⚡ Pre-Workout</h3>
-                        <p>Provoca un aumento de energía, fuerza y resistencia.</p>
-                        <a href="#preworkout-products" class="btn-category">Ver Productos</a>
-                    </div>
+                <div class="about-images">
+                    <img src="assets/fitness-gym.jpg" alt="Gimnasio y Pesas">
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Sección Pasos para Pedir (Basado en Imagen 28) -->
-    <section class="how-to-order" style="background-color: #f9f9f9; padding: 4rem 1rem;">
+    <!-- Sección Catálogo (Productos) -->
+    <section id="catalogo" class="container">
+        <h3>Nuestros Top Productos</h3>
+        <div class="product-grid">
+            <!-- Producto 1 -->
+            <div class="card">
+                <img src="assets/whey-epic.jpg" alt="Epic Whey Protein">
+                <h4>Proteínas (Whey/Isolate)</h4>
+                <p>Desde 20 servicios (25-30usd) hasta 55-85 servicios (50-90usd). Ideal para masa muscular.</p>
+                <div class="price-tag">Desde $25 USD</div>
+            </div>
+            <!-- Producto 2 -->
+            <div class="card">
+                <img src="assets/creatine-godly.jpg" alt="Godly CRE Creatine">
+                <h4>Creatinas</h4>
+                <p>Rendimiento y fuerza explosiva. Promociones desde 30 servicios por $18 USD hasta 200 servicios.</p>
+                <div class="price-tag">Desde $18 USD</div>
+            </div>
+            <!-- Producto 3 -->
+            <div class="card">
+                <img src="assets/oxyshred.jpg" alt="OxyShred Pre Workout">
+                <h4>Pre-Entrenos</h4>
+                <p>Energía y resistencia para tu rutina. Dosis de 20 a 60 servicios. ¡Samples de $0.80 USD!</p>
+                <div class="price-tag">Desde $20 USD</div>
+            </div>
+            <!-- Producto 4 -->
+            <div class="card">
+                <img src="assets/hydroxyelite.jpg" alt="HydroxyElite Fat Burner">
+                <h4>Quemadores de Grasa</h4>
+                <p>Acelera tu metabolismo y elimina la ansiedad. Presentaciones de 60 y 90 servicios desde $11 USD.</p>
+                <div class="price-tag">Desde $11 USD</div>
+            </div>
+        </div>
+        <!-- Muestras (Samples) -->
+        <div class="samples-banner">
+            <h4>🎯 ¿No estás seguro? Prueba los Samples</h4>
+            <p><strong>Proteína:</strong> $1.00 USD (1 servicio) | <strong>Pre-entreno:</strong> $0.80 USD (1 servicio)</p>
+        </div>
+    </section>
+
+    <!-- Sección Educativa (Creatina) -->
+    <section id="educacion" class="section-gray">
         <div class="container">
-            <h2 class="section-title">¿Cómo hago mi encargo?</h2>
-            <div class="steps-grid">
-                <div class="step-box">
-                    <div class="step-icon">1</div>
-                    <h3>Contáctanos</h3>
-                    <p>Escríbenos por WhatsApp o Instagram para preguntar disponibilidad.</p>
+            <h3>Desmentimos Mitos: La Creatina</h3>
+            <div class="edu-flex">
+                <div class="edu-text">
+                    <h4>¿Por qué la creatina <span class="highlight">NO hincha</span>?</h4>
+                    <p>Porque el agua se mete para <strong>adentro del músculo</strong> (espacio intracelular), no debajo de la piel (espacio extracelular).</p>
+                    <p><strong>Beneficios:</strong> Mejora la hidratación celular, la recuperación y la síntesis de proteínas.</p>
+                    <p class="quote">"Osea el músculo más lleno y duro. Como apretar una guayaba madura, no un aguacate pasado."</p>
+                    <p><strong>¿Por qué otras personas se ven hinchadas?</strong> Consumo excesivo de sodio, pan o mala digestión. Si tienes dudas, envíalos a @sheicas_shop a ver si abren sus entendederas.</p>
+                    <a href="https://www.instagram.com/sheicas_shop/" target="_blank" class="btn-secondary">Síguenos para más tips</a>
                 </div>
-                <div class="step-box">
-                    <div class="step-icon">2</div>
-                    <h3>Pide Disponibilidad</h3>
-                    <p>Dinos qué producto quieres y verificamos stock.</p>
-                </div>
-                <div class="step-box">
-                    <div class="step-icon">3</div>
-                    <h3>Compra con Confianza</h3>
-                    <p>Haz tu pedido y recíbelo con la mejor calidad.</p>
-                </div>
-                <div class="step-box">
-                    <div class="step-icon">4</div>
-                    <h3>¡Reseña y Comparte!</h3>
-                    <p>Una vez recibas tu producto, envíanos tu reseña y forma parte de la tribu.</p>
+                <div class="edu-image">
+                    <img src="assets/creatine-multiple.jpg" alt="Creatinas Variadas">
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Sección Productos Estrella (Imágenes 29, 30, 31) -->
-    <section class="products-section" id="productos">
-        <div class="container">
-            <h2 class="section-title">✨ Productos Estrella</h2>
-            <div class="products-grid">
-                
-                <!-- PRODUCTO 1: Fat Burner (Imagen 29) -->
-                <div class="product-card">
-                    <div class="product-img-wrapper">
-                        <img src="imagen29-producto-fatburner.jpg" alt="Hydroxyelite Fat Burner">
-                    </div>
-                    <div class="product-details">
-                        <h3>Hydroxyelite (Extreme Diet Aid)</h3>
-                        <p><strong>Categoría:</strong> Fat Burner</p>
-                        <p><strong>Precio:</strong> $14 USD (90 servicios)</p>
-                        <ul class="product-features">
-                            <li>✅ Acelera metabolismo</li>
-                            <li>✅ Reduce apetito</li>
-                            <li>⚠️ No consumir después de las 6:00pm</li>
-                        </ul>
-                        <a href="https://wa.me/5352433031?text=Hola%20SheiCa's%20Shop%2C%20quiero%20pedir%20disponibilidad%20de%20Hydroxyelite%20(Fat%20Burner)." class="btn-whatsapp" target="_blank">
-                            <i class="fab fa-whatsapp"></i> Pedir Disponibilidad
-                        </a>
-                    </div>
-                </div>
-
-                <!-- PRODUCTO 2: Proteína (Imagen 30) -->
-                <div class="product-card">
-                    <div class="product-img-wrapper">
-                        <img src="imagen30-producto-epicwhey.jpg" alt="Epic Whey Protein">
-                    </div>
-                    <div class="product-details">
-                        <h3>Epic Whey (NutriFit)</h3>
-                        <p><strong>Categoría:</strong> Proteína en Polvo</p>
-                        <p><strong>Precio:</strong> $32 - $45 USD (26-40 servicios)</p>
-                        <ul class="product-features">
-                            <li>✅ Activa metabolismo</li>
-                            <li>✅ Desarrollo masa muscular</li>
-                            <li>✅ Disminuye ansiedad</li>
-                            <li>✅ Fortalece sistema inmunológico</li>
-                        </ul>
-                        <a href="https://wa.me/5352433031?text=Hola%20SheiCa's%20Shop%2C%20quiero%20pedir%20disponibilidad%20de%20Epic%20Whey%20Prote%C3%ADna." class="btn-whatsapp" target="_blank">
-                            <i class="fab fa-whatsapp"></i> Pedir Disponibilidad
-                        </a>
-                    </div>
-                </div>
-
-                <!-- PRODUCTO 3: Pre-entreno (Imagen 31) -->
-                <div class="product-card">
-                    <div class="product-img-wrapper">
-                        <img src="imagen31-producto-oxyshred.jpg" alt="OxyShred">
-                    </div>
-                    <div class="product-details">
-                        <h3>OxyShred (EHP Labs)</h3>
-                        <p><strong>Categoría:</strong> Pre-entreno</p>
-                        <p><strong>Precio:</strong> $20 - $45 USD (20-60 servicios)</p>
-                        <ul class="product-features">
-                            <li>✅ Aumenta energía</li>
-                            <li>✅ Retrasa fatiga muscular</li>
-                            <li>✅ Mejora el estado de ánimo</li>
-                            <li>✅ Quema grasa</li>
-                        </ul>
-                        <a href="https://wa.me/5352433031?text=Hola%20SheiCa's%20Shop%2C%20quiero%20pedir%20disponibilidad%20de%20OxyShred%20Pre-entreno." class="btn-whatsapp" target="_blank">
-                            <i class="fab fa-whatsapp"></i> Pedir Disponibilidad
-                        </a>
-                    </div>
-                </div>
+    <!-- Sección Testimonios -->
+    <section id="testimonios" class="container testimonials">
+        <h3>Lo que dice nuestra Tribu SheiCa</h3>
+        <div class="review-grid">
+            <div class="review-card">
+                <p class="review-text">"Muy bueno, te quita la ansiedad de comer. Lo mejor que he comprado, estoy contenta."</p>
+                <div class="user">- Cliente Satisfecha, 45 años</div>
+            </div>
+            <div class="review-card">
+                <p class="review-text">"Tremendo servicio. Estoy muy contento con los suplementos. Gracias por todo."</p>
+                <div class="user">- Cliente Feedback</div>
+            </div>
+            <div class="review-card">
+                <p class="review-text">"Estaba loco por probar esto (Pre-entreno). La creatina me encantó, la probé del otro barbero."</p>
+                <div class="user">- Adrian (Recomendación)</div>
             </div>
         </div>
     </section>
 
-    <!-- Botón Flotante WhatsApp -->
-    <a href="https://wa.me/5352433031" class="whatsapp-float" target="_blank">
-        <i class="fab fa-whatsapp"></i>
-    </a>
+    <!-- Sección Cómo Encargar -->
+    <section id="contacto" class="section-gray">
+        <div class="container" style="text-align: center;">
+            <h3>🛒 ¿Cómo hago mi encargo?</h3>
+            <div class="steps">
+                <div class="step">1️⃣ <strong>Contacta</strong> con nosotros por WhatsApp o Instagram.</div>
+                <div class="step">2️⃣ <strong>Pide disponibilidad</strong> del producto que deseas.</div>
+                <div class="step">3️⃣ <strong>Haz tu compra</strong> con total confianza.</div>
+                <div class="step">4️⃣ <strong>Envíanos una reseña</strong> cuando recibas tu producto.</div>
+            </div>
+            <div class="cta-wrapper">
+                <a href="https://wa.me/5352433031" target="_blank" class="btn-hero">Escríbeme a WhatsApp</a>
+                <p style="margin-top:10px; color:#666;">O búscanos en IG: <strong>@sheicas_shop</strong></p>
+            </div>
+        </div>
+    </section>
 
     <!-- Footer -->
     <footer>
-        <div class="container">
+        <div class="footer-container">
+            <div class="logo-footer">
+                <span class="purple">S</span><span class="orange">C</span> SheiCa's Shop
+            </div>
             <p>© 2026 SheiCa's Shop. Todos los derechos reservados.</p>
-            <p>Vitaminas & Suplementos de Calidad. #SheiCaShop</p>
-            <div class="social-links">
-                <a href="#"><i class="fab fa-instagram"></i></a>
-                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            <div class="socials">
+                <a href="https://www.instagram.com/sheicas_shop/" target="_blank">Instagram</a>
+                <a href="https://wa.me/5352433031" target="_blank">WhatsApp</a>
             </div>
         </div>
     </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/5352433031" target="_blank" class="whatsapp-float">💬</a>
 
     <script src="script.js"></script>
 </body>
